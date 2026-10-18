@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">MyApp005ObjednavkaV2</string>
+    <string name="main_title">Bicycle Order</string>
+    <string name="subtitle_select_bike">Which bike would you like to order?</string>
+    <string name="bike_oiz_m10">Oiz M10</string>
+    <string name="bike_oiz_m20">Oiz M20</string>
+    <string name="bike_oiz_m30">Oiz M30</string>
+    <string name="option_fork">Better Fork</string>
+    <string name="option_saddle">Better Saddle</string>
+    <string name="option_handlebar">Carbon Handlebars</string>
+    <string name="btn_order">Order Now</string>
+    <string name="order_summary_placeholder">Order Summary</string>
+    <string name="bike_image_content_description">Bicycle photo</string>
+    <string name="order_summary_title">Order Summary:</string>
+    <string name="item_format">• %1$s: %2$s CZK</string>
+    <string name="total_price_format">Total Price: %s CZK</string>
+
+    <!-- SummaryActivity -->
+    <string name="summary_title">Order Recap</string>
+    <string name="summary_bike">Bike model: %s</string>
+    <string name="summary_options">Extra equipment:</string>
+    <string name="summary_no_options">none</string>
+    <string name="btn_back">Back to edit</string>
+    <string name="terms_title">Terms and Conditions</string>
+    <string name="terms_text">1. Introduction\nThese terms govern the rights and obligations of the seller and the buyer when purchasing a bicycle through this application. By submitting the order, the buyer confirms having read and accepted these terms.\n\n2. Order and contract\nAn order becomes binding once it is confirmed. The seller may refuse an order if the goods are out of stock or the order details are clearly untrue. The purchase contract is concluded when the buyer receives the order confirmation.\n\n3. Price and payment\nAll prices are in Czech crowns including VAT. The price of extra equipment is added to the price of the selected model. Payment can be made by bank transfer, online by card or in cash when picking up at the store.\n\n4. Delivery\nThe bike is usually ready for pickup within 10 working days of the order. Installation of extra equipment is included in the price. The buyer will be notified by e-mail or text message when the bike is ready.\n\n5. Withdrawal\nThe buyer may withdraw from the contract without giving a reason within 14 days of receiving the goods. The goods must be returned undamaged, unused and in their original condition. The buyer pays the return costs. The money will be refunded within 14 days.\n\n6. Warranty and claims\nThe frame is covered by a 5-year warranty, other components by 24 months. The warranty does not cover normal wear (tyres, brake pads, chain) or damage caused by misuse, accidents or unprofessional modifications.\n\n7. Service\nThe first service check within 3 months of purchase is free. We recommend regular servicing at least once a year to extend the life of the bike and keep riding safe.\n\n8. Personal data\nPersonal data are processed in accordance with the GDPR solely for the purpose of handling the order. Data are not passed on to third parties except carriers and payment gateways required to complete the purchase.\n\n9. Final provisions\nThese terms take effect on the date of publication. The seller may change them; the terms valid at the moment the order is submitted are binding for the buyer.</string>
+</resources>

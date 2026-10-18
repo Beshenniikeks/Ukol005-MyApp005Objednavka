@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">MyApp005ObjednavkaV2</string>
+    <string name="main_title">Objednávka kola</string>
+    <string name="subtitle_select_bike">Jaké kolo si chcete objednat?</string>
+    <string name="bike_oiz_m10">Oiz M10</string>
+    <string name="bike_oiz_m20">Oiz M20</string>
+    <string name="bike_oiz_m30">Oiz M30</string>
+    <string name="option_fork">Lepší vidlice</string>
+    <string name="option_saddle">Lepší sedlo</string>
+    <string name="option_handlebar">Karbonová řídítka</string>
+    <string name="btn_order">Objednat</string>
+    <string name="order_summary_placeholder">Souhrn objednávky</string>
+    <string name="bike_image_content_description">Fotografie kola</string>
+    <string name="order_summary_title">Souhrn objednávky:</string>
+    <string name="item_format">• %1$s: %2$s Kč</string>
+    <string name="total_price_format">Celková cena: %s Kč</string>
+
+    <!-- SummaryActivity -->
+    <string name="summary_title">Rekapitulace objednávky</string>
+    <string name="summary_bike">Model kola: %s</string>
+    <string name="summary_options">Příplatková výbava:</string>
+    <string name="summary_no_options">žádná</string>
+    <string name="btn_back">Zpět k úpravě</string>
+    <string name="terms_title">Obchodní podmínky</string>
+    <string name="terms_text">1. Úvodní ustanovení\nTyto obchodní podmínky upravují vzájemná práva a povinnosti mezi prodávajícím a kupujícím při nákupu jízdního kola prostřednictvím této aplikace. Odesláním objednávky kupující potvrzuje, že se s podmínkami seznámil a souhlasí s nimi.\n\n2. Objednávka a uzavření smlouvy\nObjednávka je závazná okamžikem jejího potvrzení. Prodávající si vyhrazuje právo objednávku odmítnout, pokud zboží není skladem nebo pokud údaje v objednávce zjevně nejsou pravdivé. Kupní smlouva vzniká doručením potvrzení objednávky kupujícímu.\n\n3. Cena a platební podmínky\nVšechny ceny jsou uvedeny v korunách českých včetně DPH. Cena příplatkové výbavy se připočítává k ceně zvoleného modelu. Platbu lze provést převodem na účet, kartou online nebo v hotovosti při osobním odběru na prodejně.\n\n4. Dodací podmínky\nKolo je standardně připraveno k odběru do 10 pracovních dnů od přijetí objednávky. Montáž příplatkové výbavy je zahrnuta v ceně. O připravenosti kola bude kupující informován e-mailem nebo SMS zprávou.\n\n5. Odstoupení od smlouvy\nKupující má právo odstoupit od smlouvy bez udání důvodu do 14 dnů od převzetí zboží. Zboží musí být vráceno nepoškozené, nepoužité a v původním stavu. Náklady na vrácení zboží nese kupující. Peníze budou vráceny do 14 dnů od doručení odstoupení.\n\n6. Záruka a reklamace\nNa rám jízdního kola poskytuje prodávající záruku 5 let, na ostatní komponenty 24 měsíců. Záruka se nevztahuje na běžné opotřebení (pláště, brzdové destičky, řetěz) ani na poškození způsobené nesprávným používáním, nehodou nebo neodbornou úpravou.\n\n7. Servis\nPrvní servisní prohlídka do 3 měsíců od zakoupení je zdarma. Doporučujeme pravidelný servis minimálně jednou ročně, který prodlužuje životnost kola a zvyšuje bezpečnost jízdy.\n\n8. Ochrana osobních údajů\nOsobní údaje kupujícího jsou zpracovávány v souladu s nařízením GDPR výhradně za účelem vyřízení objednávky. Údaje nejsou předávány třetím stranám s výjimkou dopravců a platebních bran nezbytných pro dokončení obchodu.\n\n9. Závěrečná ustanovení\nTyto podmínky nabývají účinnosti dnem zveřejnění. Prodávající si vyhrazuje právo podmínky měnit; pro kupujícího jsou závazné podmínky platné v okamžiku odeslání objednávky. Vztahy neupravené těmito podmínkami se řídí občanským zákoníkem.</string>
+</resources>

@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">MyApp005ObjednavkaV2</string>
+    <string name="main_title">Fahrradbestellung</string>
+    <string name="subtitle_select_bike">Welches Fahrrad möchten Sie bestellen?</string>
+    <string name="bike_oiz_m10">Oiz M10</string>
+    <string name="bike_oiz_m20">Oiz M20</string>
+    <string name="bike_oiz_m30">Oiz M30</string>
+    <string name="option_fork">Bessere Gabel</string>
+    <string name="option_saddle">Besserer Sattel</string>
+    <string name="option_handlebar">Carbon-Lenker</string>
+    <string name="btn_order">Jetzt bestellen</string>
+    <string name="order_summary_placeholder">Bestellübersicht</string>
+    <string name="bike_image_content_description">Fahrradfoto</string>
+    <string name="order_summary_title">Bestellübersicht:</string>
+    <string name="item_format">• %1$s: %2$s CZK</string>
+    <string name="total_price_format">Gesamtpreis: %s CZK</string>
+
+    <!-- SummaryActivity -->
+    <string name="summary_title">Bestellzusammenfassung</string>
+    <string name="summary_bike">Fahrradmodell: %s</string>
+    <string name="summary_options">Zusatzausstattung:</string>
+    <string name="summary_no_options">keine</string>
+    <string name="btn_back">Zurück zur Bearbeitung</string>
+    <string name="terms_title">Allgemeine Geschäftsbedingungen</string>
+    <string name="terms_text">1. Einleitung\nDiese Bedingungen regeln die Rechte und Pflichten von Verkäufer und Käufer beim Kauf eines Fahrrads über diese Anwendung. Mit dem Absenden der Bestellung bestätigt der Käufer, die Bedingungen gelesen und akzeptiert zu haben.\n\n2. Bestellung und Vertrag\nDie Bestellung wird mit ihrer Bestätigung verbindlich. Der Verkäufer kann eine Bestellung ablehnen, wenn die Ware nicht vorrätig ist oder die Angaben offensichtlich falsch sind. Der Kaufvertrag kommt mit der Zustellung der Bestellbestätigung zustande.\n\n3. Preis und Zahlung\nAlle Preise sind in tschechischen Kronen inklusive MwSt. angegeben. Der Preis der Zusatzausstattung wird zum Preis des gewählten Modells addiert. Die Zahlung ist per Überweisung, online mit Karte oder bar bei Abholung möglich.\n\n4. Lieferung\nDas Fahrrad ist in der Regel innerhalb von 10 Werktagen abholbereit. Die Montage der Zusatzausstattung ist im Preis enthalten. Der Käufer wird per E-Mail oder SMS benachrichtigt.\n\n5. Widerruf\nDer Käufer kann innerhalb von 14 Tagen nach Erhalt der Ware ohne Angabe von Gründen vom Vertrag zurücktreten. Die Ware muss unbeschädigt, unbenutzt und im Originalzustand zurückgegeben werden. Die Rücksendekosten trägt der Käufer.\n\n6. Garantie und Reklamation\nAuf den Rahmen gewährt der Verkäufer 5 Jahre Garantie, auf die übrigen Komponenten 24 Monate. Normaler Verschleiß (Reifen, Bremsbeläge, Kette) sowie Schäden durch falsche Benutzung oder Unfälle sind ausgeschlossen.\n\n7. Service\nDie erste Inspektion innerhalb von 3 Monaten nach dem Kauf ist kostenlos. Wir empfehlen mindestens einmal jährlich einen Service, der die Lebensdauer des Fahrrads verlängert.\n\n8. Datenschutz\nPersonenbezogene Daten werden gemäß DSGVO ausschließlich zur Abwicklung der Bestellung verarbeitet. Eine Weitergabe an Dritte erfolgt nur an Spediteure und Zahlungsdienstleister.\n\n9. Schlussbestimmungen\nDiese Bedingungen treten mit ihrer Veröffentlichung in Kraft. Für den Käufer gelten die zum Zeitpunkt der Bestellung gültigen Bedingungen.</string>
+</resources>
